@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "files": {
+    "calibration": "../../../demos/cockpit/captures/tokyo-street/calibration.json",
+    "sensors": "sensors.json"
+  },
+  "vehicle": {
+    "wheelbaseM": 2.703,
+    "bodyWidthM": 2.25,
+    "frontOverhangM": 1.1235,
+    "rearOverhangM": 1.1235,
+    "wheelRadiusM": 0.34,
+    "outlineM": [
+      [2.47, 0.79], [2.0, 1.125], [-2.17, 1.125], [-2.47, 0.86],
+      [-2.47, -0.86], [-2.17, -1.125], [2.0, -1.125], [2.47, -0.79]
+    ]
+  },
+  "grid": {"width": 320, "height": 400, "pixelsPerMetre": 32},
+  "ground": {
+    "nearSideM": 0.72,
+    "nearEndM": 1.35,
+    "sideShadowM": 0.38,
+    "bumperShadowM": 0.85,
+    "mountInsetM": 0.12,
+    "edgeFeatherPx": 24
+  },
+  "guides": {
+    "frontRangeM": 3.0,
+    "rearRangeM": 3.0,
+    "bumperGapM": 0.2,
+    "sideMarginM": 0.05,
+    "lineWidthM": 0.12,
+    "rearMarkerM": 1.0
+  }
+}

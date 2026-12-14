@@ -1,0 +1,125 @@
+{
+  "gearValues": {"P": 0, "R": 1, "N": 2, "D": 3},
+  "signals": [
+    {
+      "name": "gear",
+      "id": 256,
+      "start": 0,
+      "bits": 8,
+      "signed": 0,
+      "scale": 1
+    },
+    {
+      "name": "turn",
+      "id": 256,
+      "start": 8,
+      "bits": 8,
+      "signed": 0,
+      "scale": 1
+    },
+    {
+      "name": "avm",
+      "id": 256,
+      "start": 16,
+      "bits": 1,
+      "signed": 0,
+      "scale": 1
+    },
+    {
+      "name": "speed",
+      "id": 257,
+      "start": 0,
+      "bits": 16,
+      "signed": 0,
+      "scale": 0.01
+    },
+    {
+      "name": "steering",
+      "id": 257,
+      "start": 16,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.1
+    },
+    {
+      "name": "sonar0",
+      "id": 272,
+      "start": 0,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "sonar1",
+      "id": 272,
+      "start": 16,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "sonar2",
+      "id": 272,
+      "start": 32,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "sonar3",
+      "id": 272,
+      "start": 48,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "sonar4",
+      "id": 273,
+      "start": 0,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "sonar5",
+      "id": 273,
+      "start": 16,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "sonar6",
+      "id": 273,
+      "start": 32,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "sonar7",
+      "id": 273,
+      "start": 48,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "blindLeft",
+      "id": 288,
+      "start": 0,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    },
+    {
+      "name": "blindRight",
+      "id": 288,
+      "start": 16,
+      "bits": 16,
+      "signed": 1,
+      "scale": 0.01
+    }
+  ]
+}

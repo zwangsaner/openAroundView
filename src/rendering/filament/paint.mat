@@ -1,0 +1,35 @@
+material {
+    name : OsvVehicle,
+    shadingModel : lit,
+    parameters : [ { type : float3, name : finishColor } ],
+    requires : [ color ]
+}
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        vec3 c = getColor().rgb;
+        // Named surfaces from VehicleMesh. Retain the old color convention for
+        // external cars without explicit roles.
+        int role = int(getColor().a * 16. + .5);
+        bool glass = role == 2 || (role == 0 && c.b > .04 && c.b < .145 && c.r < .075);
+        bool paint = role == 1 || (role == 0 && c.b > .48 && c.r < .80);
+        bool rim = (role >= 3 && role <= 5) ||
+                   (role == 0 && c.r > .10 && c.r < .35 && abs(c.r-c.b) < .01);
+        material.baseColor = vec4(paint ? materialParams.finishColor : c,1.);
+        material.metallic = paint ? .70 : (rim ? .84 : .05);
+        material.roughness = glass ? .095 : (paint ? .20 : (rim ? .26 : .62));
+        material.clearCoat = paint ? 1. : (glass ? .69 : 0.);
+        material.clearCoatRoughness = .085;
+        if (role == 6) {
+            material.metallic = .55;
+            material.roughness = .21;
+        }
+        if (role == 7) material.emissive = vec4(c * 4.5,0.);
+        if (role == 8) {
+            material.roughness = .25;
+            material.emissive = vec4(c * .85,0.);
+        }
+        if (role == 0 && c.r > .15 && c.g < .01) material.emissive = vec4(c * 4.,0.);
+        if (role == 9) material.roughness = .32;
+    }
+}

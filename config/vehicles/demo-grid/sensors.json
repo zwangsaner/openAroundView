@@ -1,0 +1,8 @@
+{
+  "sonar": [
+    {"side": "front", "xM": 2.42, "yM": 0.62, "yawDeg": 12},
+    {"side": "front", "xM": 2.42, "yM": -0.62, "yawDeg": -12},
+    {"side": "rear", "xM": -2.42, "yM": -0.62, "yawDeg": -168},
+    {"side": "rear", "xM": -2.42, "yM": 0.62, "yawDeg": 168}
+  ]
+}

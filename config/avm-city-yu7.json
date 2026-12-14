@@ -1,0 +1,26 @@
+{
+  "files": {
+    "model": "../resources/cockpit/models/xiaomi-yu7/model.glb"
+  },
+  "vehicle": {
+    "wheelbaseM": 2.89,
+    "bodyWidthM": 2.12673,
+    "frontOverhangM": 0.934,
+    "rearOverhangM": 0.97,
+    "wheelRadiusM": 0.367
+  },
+  "guides": {
+    "frontRangeM": 3.0,
+    "rearRangeM": 3.0,
+    "bumperGapM": 0.2,
+    "sideMarginM": 0.05,
+    "lineWidthM": 0.12,
+    "rearMarkerM": 1.0
+  },
+  "parking": {
+    "standbySpeedKmh": 40
+  },
+  "rendering": {
+    "turnAssistSteeringDeg": 5
+  }
+}

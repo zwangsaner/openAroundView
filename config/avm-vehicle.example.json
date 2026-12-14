@@ -1,0 +1,34 @@
+{
+  "vehicle": {
+    "wheelbaseM": 2.703,
+    "bodyWidthM": 2.25,
+    "frontOverhangM": 1.1235,
+    "rearOverhangM": 1.1235,
+    "wheelRadiusM": 0.34
+  },
+  "guides": {
+    "frontRangeM": 3.0,
+    "rearRangeM": 3.0,
+    "bumperGapM": 0.2,
+    "sideMarginM": 0.05,
+    "lineWidthM": 0.12,
+    "rearMarkerM": 1.0
+  },
+  "parking": {
+    "closeM": 0.5,
+    "nearM": 1.1,
+    "maxRangeM": 3.0,
+    "obstacleEnterM": 1.5,
+    "obstacleExitM": 1.7,
+    "obstacleSpeedKmh": 18,
+    "standbySpeedKmh": 25
+  },
+  "algorithms": {
+    "laneSpeedKmh": 50,
+    "movingMaxSpeedKmh": 12,
+    "blindDistanceM": 6,
+    "terrainHistorySeconds": 12,
+    "maxSignalAgeSeconds": 0.5,
+    "balanceIntervalFrames": 10
+  }
+}
