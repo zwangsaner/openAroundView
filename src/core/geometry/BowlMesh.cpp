@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: Apache-2.0
+// Derived from src/Bowl/AVMBowlBuffer.cpp in Jack-long1996/TinyAroundViewMonitor.
+// Modified for OpenSurroundView to store all rings in one contiguous vertex buffer.
+
 #include "avm/geometry/BowlMesh.h"
 
 #include <algorithm>

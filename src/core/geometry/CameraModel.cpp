@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Derived from src/Bowl/AVMCamera.cpp in Jack-long1996/TinyAroundViewMonitor.
+// Created by longyaowei on 2022/5/4.
+// Modified for OpenSurroundView to separate camera transforms from ray projection.
+
 #include "avm/geometry/CameraModel.h"
 
 #include <glm/gtc/matrix_transform.hpp>

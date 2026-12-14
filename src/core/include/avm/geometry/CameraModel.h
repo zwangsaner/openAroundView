@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Derived from src/Bowl/AVMCamera.h in Jack-long1996/TinyAroundViewMonitor.
+// Created by longyaowei on 2022/5/4.
+// Modified for OpenSurroundView to share calibration fields across camera models.
+
 #pragma once
 
 #include <glm/mat4x4.hpp>

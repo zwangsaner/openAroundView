@@ -255,6 +255,6 @@ python3 tools/isaac_sim/run_tokyo_cockpit.py --scenario luxembourg --fps 12
 
 通过 `-DOSV_BUILD_ISAAC_VALIDATION=ON` 构建 `osv_export_bowl`。用系统 Python 和 NumPy、OpenCV、Pillow 运行 `tools/isaac_sim/bake_comparison.py <采集目录> <osv_export_bowl>`。采集目录包含 `calibration.json`，每个 `position-*` 子目录包含前、右、后、左四张 `fisheye-*.png`。再用 Isaac Sim 的 `python.sh` 执行 `tools/isaac_sim/render_comparison.py <采集目录> <原车与灯光USD> <新车模USD>`，输出同条件下的 2D 和 3D 前后对照。
 
-## 项目来源
+## 许可证
 
-本项目基于 TinyAroundViewMonitor 开发，采用 Apache-2.0 许可证。 [上游项目](https://github.com/Jack-long1996/TinyAroundViewMonitor) · [许可证](LICENSE)
+本项目采用 [Apache License 2.0](LICENSE) 开源。

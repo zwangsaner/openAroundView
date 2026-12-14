@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: Apache-2.0
+// Derived from src/Bowl/AVMBowlBuffer.h in Jack-long1996/TinyAroundViewMonitor.
+// Modified for OpenSurroundView to support configurable vehicle geometry and wall profiles.
+
 #pragma once
 
 #include "VehicleGeometry.h"
